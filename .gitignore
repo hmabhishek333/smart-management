@@ -1,0 +1,29 @@
+# Root .gitignore for Smart Management Project
+
+# Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+
+# IDEs
+**/.idea/
+**/.vscode/
+**/*.iml
+**/*.iws
+**/*.ipr
+**/.settings/
+**/.classpath/
+**/.project/
+
+# Logs
+**/logs/
+**/*.log
+
+# OS files
+**/.DS_Store
+Thumbs.db
